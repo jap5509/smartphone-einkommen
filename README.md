@@ -1,6 +1,3 @@
-# Artikel auf Deutsch
-
-
 
 # Mit dem Handy Geld verdienen: Welche Methoden funktionieren wirklich, was ist realistisch — und was ist der schnellste Einstieg für Anfänger?
 
